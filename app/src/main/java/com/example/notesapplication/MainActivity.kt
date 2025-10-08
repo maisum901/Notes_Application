@@ -1,9 +1,8 @@
-package com.example.notesapplication.ui
+package com.example.notesapplication
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
-import com.example.notesapplication.R
 import com.example.notesapplication.databinding.ActivityMainBinding
 import com.example.notesapplication.ui.AddNoteFragment
 import com.example.notesapplication.ui.ViewNotesFragment

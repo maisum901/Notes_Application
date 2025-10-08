@@ -28,7 +28,11 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+    buildFeatures{
+        dataBinding=true
+    }
 }
+
 
 dependencies {
     implementation("org.jetbrains.kotlin:kotlin-stdlib:1.9.24")
